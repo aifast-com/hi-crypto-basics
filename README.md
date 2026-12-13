@@ -4,7 +4,7 @@
 
 सीमाएँ बदलती रहती हैं; यह सूची साप्ताहिक रूप से दोबारा जाँची जाती है।
 
-हम साप्ताहिक दोबारा जाँचते हैं; बदलाव Telegram चैनल पर आते हैं:[USDT PH Guide](https://t.me/usdt_ph_guide)
+हम साप्ताहिक दोबारा जाँचते हैं; बदलाव Telegram चैनल पर आते हैं:[USDT India Guide](https://t.me/usdt_in_guide)
 
 ## हाल के बदलाव (आधिकारिक changelog)
 
@@ -130,4 +130,4 @@ Coins.ph asks scam victims to report through the Coins app or its contact form w
 - **The page says:** “Message us immediately through the Coins app or fill out our contact form” / “You can also call us at our helpline: 882-26467 (882-COINS).” / “giving you an update within 2 business days” / “PNP Anti-Cybercrime Group” / “NBI Cybercrime Division”
 - **Checked:** 2026-12-13
 
-सुधार और अपडेट:[चैनल जॉइन करें](https://t.me/usdt_ph_guide)
+सुधार और अपडेट:[चैनल जॉइन करें](https://t.me/usdt_in_guide)
