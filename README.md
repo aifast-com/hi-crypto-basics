@@ -59,11 +59,11 @@ Each activated Tron account gets 600 free Bandwidth, refilled gradually over 24 
 
 ### First send to a brand-new Tron address
 
-Sending TRX to a Tron address that has never been used activates it, and the sender pays an account creation fee, currently 1 TRX on Mainnet.
+Sending TRX to a Tron address that has never been used activates it: transfer TRX or a TRC-10 token from an existing account, and on Mainnet the sender pays an account creation fee of 1 TRX.
 
 - **Official page:** [https://developers.tron.network/docs/account](https://developers.tron.network/docs/account)
-- **The page says:** “Send any amount of TRX or a TRC-10 token from an existing account to the new address” / “The sender pays the account creation fee, currently 1 TRX on Mainnet.”
-- **Checked:** 2026-12-13
+- **The page says:** “There are two activation paths: Standard activation — Transfer TRX or TRC-10 tokens from an existing account to the new address, or call wallet/createaccount.” / “On Mainnet, the sender pays an account creation fee of 1 TRX. Standard activation cannot use free Bandwidth.”
+- **Checked:** 2026-12-17
 
 ### Real USDT on Tron has one contract address
 
@@ -129,5 +129,37 @@ Coins.ph asks scam victims to report through the Coins app or its contact form w
 - **Official page:** [https://support.coins.ph/hc/en-us/articles/115000045622-Reporting-scam-or-fraudulent-activity](https://support.coins.ph/hc/en-us/articles/115000045622-Reporting-scam-or-fraudulent-activity)
 - **The page says:** “Message us immediately through the Coins app or fill out our contact form” / “You can also call us at our helpline: 882-26467 (882-COINS).” / “giving you an update within 2 business days” / “PNP Anti-Cybercrime Group” / “NBI Cybercrime Division”
 - **Checked:** 2026-12-13
+
+### FIU-IND: India's central financial intelligence unit
+
+Financial Intelligence Unit - India (FIU-IND) is the central, national agency responsible for receiving, processing, analyzing and disseminating information relating to suspect financial transactions to enforcement agencies and foreign FIUs.
+
+- **Official page:** [https://fiuindia.gov.in/](https://fiuindia.gov.in/)
+- **The page says:** “Financial Intelligence Unit - India (FIU-IND) is the central, national agency responsible for receiving, processing, analyzing and disseminating information relating to suspect financial transactions to enforcement agencies and foreign FIUs.”
+- **Checked:** 2026-12-17
+
+### FIU-IND: VDA service providers register as reporting entities
+
+FIU-IND's homepage carries a notice on registering Virtual Digital Asset Service Providers with FIU-IND as reporting entities; its laws section lists PMLA 2002 and the PML (Maintenance of Records) Rules 2005.
+
+- **Official page:** [https://fiuindia.gov.in/](https://fiuindia.gov.in/)
+- **The page says:** “Registration of Virtual Digital Asset Service Providers in FIU-IND as Reporting Entity-reg.” / “PMLA 2002 Scheduled Offences PML(Maintenance of Records) Rules 2005”
+- **Checked:** 2026-12-17
+
+### FIU-IND: the unit never asks individuals for information
+
+FIU-IND's homepage warns that it does not seek any information from individuals: a letter or query asking for it is a fraud and should be reported to the police and brought to FIU-IND's notice.
+
+- **Official page:** [https://fiuindia.gov.in/](https://fiuindia.gov.in/)
+- **The page says:** “Warning for attempted Frauds! FIU-India does not seek any information from individuals. If any person receives any such letter/query, it is a fraud and it should be immediately reported to the Police and also brought to the notice of FIU-IND”
+- **Checked:** 2026-12-17
+
+### CoinDCX help center: KYC, tax & reports, fraud prevention
+
+CoinDCX's help center covers KYC, bank account verification, INR and crypto deposit & withdrawal, Tax & Reports (verify your tax deductions) and fraud prevention topics.
+
+- **Official page:** [https://support.coindcx.com/](https://support.coindcx.com/)
+- **The page says:** “Know Your Customer (KYC) Everything you need to know about KYC” / “Tax & Reports Verify your Tax Deductions” / “Fraud Prevention & Account Safety Protect your account from scams and fraud”
+- **Checked:** 2026-12-17
 
 सुधार और अपडेट:[चैनल जॉइन करें](https://t.me/usdt_in_guide)
