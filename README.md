@@ -14,7 +14,7 @@ Tether issues USDT on several blockchains, including Tron (TRC20), Ethereum (ERC
 
 - **Official page:** [https://tether.to/en/supported-protocols/](https://tether.to/en/supported-protocols/)
 - **The page says:** “TETHER tokens exist on multiple blockchains” / “TRC20 Token via Tron Blockchain” / “ERC20 Token via Ethereum Blockchain” / “Solana Token via Solana Blockchain” / “Ton Jetton via Ton Blockchain”
-- **Checked:** 2026-12-17
+- **Checked:** 2026-12-19
 
 ### Wrong network = money at risk
 
@@ -22,7 +22,7 @@ Coins.ph warns that sending a token over a network it does not support can fail 
 
 - **Official page:** [https://support.coins.ph/hc/en-us/articles/16825824904473-Supported-Tokens-and-Networks-on-Coins-ph](https://support.coins.ph/hc/en-us/articles/16825824904473-Supported-Tokens-and-Networks-on-Coins-ph)
 - **The page says:** “Sending unsupported tokens or using an unsupported network may result in failed transactions or permanent loss of funds.” / “Sending unsupported tokens will result in loss of funds as they cannot be recovered.”
-- **Checked:** 2026-12-17
+- **Checked:** 2026-12-19
 
 ### What a Tron (TRC20) address looks like
 
@@ -30,7 +30,7 @@ A Tron wallet address as shown in wallets is 34 characters long and starts with 
 
 - **Official page:** [https://developers.tron.network/docs/account](https://developers.tron.network/docs/account)
 - **The page says:** “Base58Check — 34 characters starting with T”
-- **Checked:** 2026-12-17
+- **Checked:** 2026-12-19
 
 ### No undo button
 
@@ -38,7 +38,7 @@ Coins.ph: once a crypto transaction is sent it is irreversible, and transactions
 
 - **Official page:** [https://support.coins.ph/hc/en-us/articles/900005937126-How-to-Send-Crypto-from-your-Coins-Wallet](https://support.coins.ph/hc/en-us/articles/900005937126-How-to-Send-Crypto-from-your-Coins-Wallet)
 - **The page says:** “Once a transaction is sent, it is irreversible.” / “No, transactions in general are irreversible once confirmed.”
-- **Checked:** 2026-12-17
+- **Checked:** 2026-12-19
 
 ### Sending USDT on Tron burns TRX unless you have Energy
 
@@ -47,7 +47,7 @@ On Tron, a TRC-20 token such as USDT is a smart contract, and every smart contra
 - **Official page:** [https://developers.tron.network/docs/resource-model](https://developers.tron.network/docs/resource-model)
 - **Also:** [https://developers.tron.network/docs/trc20](https://developers.tron.network/docs/trc20)
 - **The page says:** “Any smart contract implementing the required functions and events qualifies as a TRC-20 token” / “Smart contract calls additionally consume Energy.” / “Energy has no free quota — accounts must either stake (or receive delegated) TRX to obtain it, or rely on the TRX-burn fallback.”
-- **Checked:** 2026-12-17
+- **Checked:** 2026-12-19
 
 ### Plain TRX sends can be free
 
@@ -55,7 +55,7 @@ Each activated Tron account gets 600 free Bandwidth, refilled gradually over 24 
 
 - **Official page:** [https://developers.tron.network/docs/resource-model](https://developers.tron.network/docs/resource-model)
 - **The page says:** “each activated account receives an allowance of 600 free Bandwidth. After use, the available allowance replenishes gradually over 24 hours and can be used again.” / “Energy has no free quota”
-- **Checked:** 2026-12-17
+- **Checked:** 2026-12-19
 
 ### First send to a brand-new Tron address
 
@@ -63,7 +63,7 @@ Sending TRX to a Tron address that has never been used activates it: transfer TR
 
 - **Official page:** [https://developers.tron.network/docs/account](https://developers.tron.network/docs/account)
 - **The page says:** “There are two activation paths: Standard activation — Transfer TRX or TRC-10 tokens from an existing account to the new address, or call wallet/createaccount.” / “On Mainnet, the sender pays an account creation fee of 1 TRX. Standard activation cannot use free Bandwidth.”
-- **Checked:** 2026-12-17
+- **Checked:** 2026-12-19
 
 ### Real USDT on Tron has one contract address
 
@@ -71,7 +71,7 @@ Tether lists one contract for USDT on Tron: TR7NHqjeKQxGTCi8q8ZY4pL8otSzgjLj6t. 
 
 - **Official page:** [https://tether.to/en/supported-protocols/](https://tether.to/en/supported-protocols/)
 - **The page says:** “USD₮ contract address: https://tronscan.org/\#/token20/TR7NHqjeKQxGTCi8q8ZY4pL8otSzgjLj6t”
-- **Checked:** 2026-12-17
+- **Checked:** 2026-12-19
 
 ### Nobody legit asks for your codes
 
@@ -80,7 +80,7 @@ Coins.ph says it and its employees will never ask for your password or OTP codes
 - **Official page:** [https://support.coins.ph/hc/en-us/articles/360000221102-How-to-spot-phishing-emails](https://support.coins.ph/hc/en-us/articles/360000221102-How-to-spot-phishing-emails)
 - **Also:** [https://support.coins.ph/hc/en-us/articles/202408060](https://support.coins.ph/hc/en-us/articles/202408060)
 - **The page says:** “Coins.ph and its employees will NEVER ask for your password, OTP codes, and other personal information through email, text, or call.” / “should never be shared with anyone under any circumstances”
-- **Checked:** 2026-12-17
+- **Checked:** 2026-12-19
 
 ### Treat a send like handing over cash
 
@@ -88,7 +88,7 @@ Coins.ph tells users to treat online transactions like cash payments and not to 
 
 - **Official page:** [https://support.coins.ph/hc/en-us/articles/215996477](https://support.coins.ph/hc/en-us/articles/215996477)
 - **The page says:** “Treat online transactions like cash payments. Do not send money to someone you do not know or trust.” / “We will not be able to revert the payment and return your funds since it works like virtual cash.”
-- **Checked:** 2026-12-17
+- **Checked:** 2026-12-19
 
 ### Fake "task" jobs paid in USDT
 
@@ -96,7 +96,7 @@ Coins.ph warns about easy work-from-home offers (liking videos, rating products)
 
 - **Official page:** [https://www.coins.ph/en-ph/blog/user-advisory-coins-ph-urges-vigilance-against-fraudulent-schemes-as-yearly-scam-losses-for-filipinos-reach-billions](https://www.coins.ph/en-ph/blog/user-advisory-coins-ph-urges-vigilance-against-fraudulent-schemes-as-yearly-scam-losses-for-filipinos-reach-billions)
 - **The page says:** “such as liking videos or rating products, arrive through Viber, Telegram or social media” / “often in the stablecoin USDT” / “asks for deposits to unlock bigger tasks” / “the promised earnings can never be withdrawn” / “A real job pays you; it never asks you to pay to keep working.”
-- **Checked:** 2026-12-17
+- **Checked:** 2026-12-19
 
 ### Fake Coins.ph representatives
 
@@ -104,7 +104,7 @@ Coins.ph says its official representatives do not use personal accounts and will
 
 - **Official page:** [https://support.coins.ph/hc/en-us/articles/4540118969625-How-to-spot-fake-Coins-ph-representatives](https://support.coins.ph/hc/en-us/articles/4540118969625-How-to-spot-fake-Coins-ph-representatives)
 - **The page says:** “Official representatives do not use personal accounts.” / “Legitimate representatives will never ask you to pay to a personal account.” / “Official Coins.ph URLs should start with "https://coins.ph/" or "https://pro.coins.ph/".” / “Ensure emails come from addresses ending in "@coins.ph".”
-- **Checked:** 2026-12-17
+- **Checked:** 2026-12-19
 
 ### "Guaranteed" returns are a Ponzi sign
 
@@ -112,7 +112,7 @@ Coins.ph warns that Ponzi schemes generally offer high "guaranteed" returns of 2
 
 - **Official page:** [https://support.coins.ph/hc/en-us/articles/900001974003-How-to-spot-an-investment-scheme](https://support.coins.ph/hc/en-us/articles/900001974003-How-to-spot-an-investment-scheme)
 - **The page says:** “Ponzi schemes generally offer high "guaranteed" returns of 20% or more per week or per month.” / “All investments carry a certain level of risk” / “ask for their BIR registration and SEC secondary license” / “Payments are made to individuals instead of business accounts”
-- **Checked:** 2026-12-17
+- **Checked:** 2026-12-19
 
 ### Cloud mining contracts need SEC registration
 
@@ -120,7 +120,7 @@ The Securities and Exchange Commission (SEC) has concluded that cloud mining con
 
 - **Official page:** [https://support.coins.ph/hc/en-us/articles/360000042901-Are-cloud-mining-contracts-safe](https://support.coins.ph/hc/en-us/articles/360000042901-Are-cloud-mining-contracts-safe)
 - **The page says:** “concluding that they are securities and investment contracts” / “firms offering such contracts require proper registration with the SEC” / “Coins.ph does not endorse or is affiliated in any way with such activities or products”
-- **Checked:** 2026-12-17
+- **Checked:** 2026-12-19
 
 ### Where to report a crypto scam
 
@@ -128,7 +128,7 @@ Coins.ph asks scam victims to report through the Coins app or its contact form w
 
 - **Official page:** [https://support.coins.ph/hc/en-us/articles/115000045622-Reporting-scam-or-fraudulent-activity](https://support.coins.ph/hc/en-us/articles/115000045622-Reporting-scam-or-fraudulent-activity)
 - **The page says:** “Message us immediately through the Coins app or fill out our contact form” / “You can also call us at our helpline: 882-26467 (882-COINS).” / “giving you an update within 2 business days” / “PNP Anti-Cybercrime Group” / “NBI Cybercrime Division”
-- **Checked:** 2026-12-17
+- **Checked:** 2026-12-19
 
 ### FIU-IND: India's central financial intelligence unit
 
@@ -136,7 +136,7 @@ Financial Intelligence Unit - India (FIU-IND) is the central, national agency re
 
 - **Official page:** [https://fiuindia.gov.in/](https://fiuindia.gov.in/)
 - **The page says:** “Financial Intelligence Unit - India (FIU-IND) is the central, national agency responsible for receiving, processing, analyzing and disseminating information relating to suspect financial transactions to enforcement agencies and foreign FIUs.”
-- **Checked:** 2026-12-17
+- **Checked:** 2026-12-19
 
 ### FIU-IND: VDA service providers register as reporting entities
 
@@ -144,7 +144,7 @@ FIU-IND's homepage carries a notice on registering Virtual Digital Asset Service
 
 - **Official page:** [https://fiuindia.gov.in/](https://fiuindia.gov.in/)
 - **The page says:** “Registration of Virtual Digital Asset Service Providers in FIU-IND as Reporting Entity-reg.” / “PMLA 2002 Scheduled Offences PML(Maintenance of Records) Rules 2005”
-- **Checked:** 2026-12-17
+- **Checked:** 2026-12-19
 
 ### FIU-IND: the unit never asks individuals for information
 
@@ -152,7 +152,7 @@ FIU-IND's homepage warns that it does not seek any information from individuals:
 
 - **Official page:** [https://fiuindia.gov.in/](https://fiuindia.gov.in/)
 - **The page says:** “Warning for attempted Frauds! FIU-India does not seek any information from individuals. If any person receives any such letter/query, it is a fraud and it should be immediately reported to the Police and also brought to the notice of FIU-IND”
-- **Checked:** 2026-12-17
+- **Checked:** 2026-12-19
 
 ### CoinDCX help center: KYC, tax & reports, fraud prevention
 
@@ -160,7 +160,17 @@ CoinDCX's help center covers KYC, bank account verification, INR and crypto depo
 
 - **Official page:** [https://support.coindcx.com/](https://support.coindcx.com/)
 - **The page says:** “Know Your Customer (KYC) Everything you need to know about KYC” / “Tax & Reports Verify your Tax Deductions” / “Fraud Prevention & Account Safety Protect your account from scams and fraud”
-- **Checked:** 2026-12-17
+- **Checked:** 2026-12-19
+
+### India VDA tax: 30% on transfers, 1% TDS (§2(111) definition, §§194, 393 table)
+
+Transfer of a virtual digital asset (VDA) is taxed at 30% with no deduction for expenditure (other than cost of acquisition) or allowance or set-off of loss (§194); TDS of 1% on the sum by way of consideration for transfer, threshold limit Nil (§393 TDS table); VDA is defined in §2(111).
+
+- **Official page:** [https://wm.incometaxindia.gov.in/w/section-2-1](https://wm.incometaxindia.gov.in/w/section-2-1)
+- **Also:** [https://wm.incometaxindia.gov.in/w/section-194-78](https://wm.incometaxindia.gov.in/w/section-194-78)
+- **Also:** [https://wm.incometaxindia.gov.in/w/section-393-5](https://wm.incometaxindia.gov.in/w/section-393-5)
+- **The page says:** “(111) "virtual digital asset" means— (a) any information or code or number or token (not being Indian currency or foreign currency), generated through cryptographic means or otherwise, called by any name, providing a digital representation of value exchanged with or without consideration, with the promise or representation of having inherent value, or functions as a store of value or a unit of account including its use in any financial transaction or investment, but not limited to investment scheme; and can be transferred, stored or traded electronically” / “Any income from the transfer of any virtual digital asset. 30% (a) No deduction in respect of any expenditure (other than cost of acquisition, if any) or allowance or set off of any loss shall be allowed to the assessee under any provision of this Act in computing the income referred to in column C” / “Any sum by way of consideration for transfer of a virtual digital asset. Any person. Rate: 1% \_\_\_\_\_ Threshold limit: Nil.” / “Section 2, (2 of 2) Section 2 Definitions. Back to Search Section Section Number 2 Chapter CHAPTER I - PRELIMINARY Act Income-tax Act, 2025” / “Section 194, (2 of 2) Section 194 Tax on certain incomes Back to Search Section Section Number 194 Chapter CHAPTER XIII - Determination of tax in special cases Act Income-tax Act, 2025” / “Section 393, (2 of 2) Section 393 Tax to be deducted at source. Back to Search Section Section Number 393 Chapter CHAPTER XIX - Collection and recovery of tax Act Income-tax Act, 2025”
+- **Checked:** 2026-12-19
 
 ### FIU-IND and the cyber-crime centre: landmark MOU
 
@@ -168,7 +178,7 @@ FIU-IND's homepage notices: the Financial Intelligence Unit-India and the Indian
 
 - **Official page:** [https://fiuindia.gov.in/](https://fiuindia.gov.in/)
 - **The page says:** “Financial Intelligence Unit-India and Indian Cyber Crime Coordination Centre Sign Landmark MOU to Combat Cyber Fraud and Financial Crimes”
-- **Checked:** 2026-12-17
+- **Checked:** 2026-12-19
 
 ### FIU-IND: list of non-compliant NBFCs (PML Act, FINnet2.0)
 
@@ -176,7 +186,7 @@ FIU-IND publishes the list of non-compliant NBFCs that have not fulfilled their 
 
 - **Official page:** [https://fiuindia.gov.in/](https://fiuindia.gov.in/)
 - **The page says:** “List of Non-Compliant NBFCs which have not fulfilled their obligation under PML Act and rules relating to registration on FINnet2.0 portal of FIU-IND as on 30 September 2026”
-- **Checked:** 2026-12-17
+- **Checked:** 2026-12-19
 
 ### FIU-IND: reporting entities file on FINGate 2.0
 
@@ -184,7 +194,7 @@ FIU-IND notices require reporting entities to file reports on FINGate 2.0: a not
 
 - **Official page:** [https://fiuindia.gov.in/](https://fiuindia.gov.in/)
 - **The page says:** “Notification for Filling of reports on FINGate 2.0” / “Office Memorandum for Filling of reports on FINGate 2.0 and FINGate 1.0”
-- **Checked:** 2026-12-17
+- **Checked:** 2026-12-19
 
 ### FIU-IND: FINex portal change for law enforcement agencies
 
@@ -192,7 +202,7 @@ FIU-IND announces a change of the FINex portal for Law Enforcement Agencies (LEA
 
 - **Official page:** [https://fiuindia.gov.in/](https://fiuindia.gov.in/)
 - **The page says:** “Change of FINex portal for Law Enforcement Agencies (LEAs)”
-- **Checked:** 2026-12-17
+- **Checked:** 2026-12-19
 
 ### FIU-IND: MoUs with RBI, IRDAI, NHB and NABARD
 
@@ -200,7 +210,7 @@ FIU-IND's homepage lists memoranda of understanding between FIU-IND and RBI, IRD
 
 - **Official page:** [https://fiuindia.gov.in/](https://fiuindia.gov.in/)
 - **The page says:** “MoU between FIU-IND and RBI for enhanced coordination and information exchange” / “MoU between FIU-IND and NHB for enhanced coordination and information exchange” / “MoU between FIU-IND and IRDAI for enhanced coordination and information exchange” / “MoU between FIU-IND and NABARD for enhanced coordination and information exchange”
-- **Checked:** 2026-12-17
+- **Checked:** 2026-12-19
 
 ### CoinDCX: FIU-registered entity, unregulated-products disclaimer
 
@@ -208,7 +218,7 @@ CoinDCX's support center states it is an FIU registered entity (NEBLIO TECHNOLOG
 
 - **Official page:** [https://support.coindcx.com/](https://support.coindcx.com/)
 - **The page says:** “FIU Registered entity, NEBLIO TECHNOLOGIES PVT LTD” / “Crypto products and NFTs are unregulated and can be highly risky. There may be no regulatory recourse for any loss from such transactions.”
-- **Checked:** 2026-12-17
+- **Checked:** 2026-12-19
 
 ### Tether: legacy blockchains and old tokens are no longer redeemed
 
@@ -216,6 +226,6 @@ Tether's supported-protocols page: Tether is no longer issuing or obligated to r
 
 - **Official page:** [https://tether.to/en/supported-protocols/](https://tether.to/en/supported-protocols/)
 - **The page says:** “Please note that Tether is no longer issuing or obligated to redeem Tether Tokens on the Kusama, Bitcoin Cash SLP, Omni Layer, EOS and Algorand blockchains” / “Please note that Tether has wound down and is no longer obligated to redeem EUR₮” / “please note that starting February 20, 2027 Tether will no longer be obligated to accept redemption of CNH₮” / “1 TETHER token on Blockchain X = 1 TETHER token on Blockchain Y” / “All information provided on this page regarding Tether Tokens on those blockchains is maintained strictly for historical reference purposes only”
-- **Checked:** 2026-12-17
+- **Checked:** 2026-12-19
 
 सुधार और अपडेट:[चैनल जॉइन करें](https://t.me/usdt_in_guide)
