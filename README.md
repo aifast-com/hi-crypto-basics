@@ -228,4 +228,52 @@ Tether's supported-protocols page: Tether is no longer issuing or obligated to r
 - **The page says:** “Please note that Tether is no longer issuing or obligated to redeem Tether Tokens on the Kusama, Bitcoin Cash SLP, Omni Layer, EOS and Algorand blockchains” / “Please note that Tether has wound down and is no longer obligated to redeem EUR₮” / “please note that starting February 20, 2027 Tether will no longer be obligated to accept redemption of CNH₮” / “1 TETHER token on Blockchain X = 1 TETHER token on Blockchain Y” / “All information provided on this page regarding Tether Tokens on those blockchains is maintained strictly for historical reference purposes only”
 - **Checked:** 2026-12-19
 
+### UPI पर पैसे पाने के लिए PIN या OTP की ज़रूरत नहीं
+
+CERT-In के मुताबिक पैसे पाने के लिए UPI PIN या OTP डालने की ज़रूरत नहीं है।
+
+- **Official page:** [https://www.cert-in.org.in/s2cMainServlet?VLCODE=CIAD-2024-0050&pageid=PUBVLNOTES02](https://www.cert-in.org.in/s2cMainServlet?VLCODE=CIAD-2024-0050&pageid=PUBVLNOTES02)
+- **The page says:** “you don't need a UPI PIN or OTP to receive money.”
+- **Checked:** 2026-12-20
+
+### Tron पर ब्लॉक में दर्ज होना और ट्रांसफ़र सफल होना अलग बातें हैं
+
+Tron के दस्तावेज़ के मुताबिक अंतिम माने गए ब्लॉक में दर्ज स्मार्ट कॉन्ट्रैक्ट लेनदेन भी असफल हो सकता है।
+
+- **Official page:** [https://developers.tron.network/reference/gettransactioninfobyid-1](https://developers.tron.network/reference/gettransactioninfobyid-1)
+- **The page says:** “Inclusion in a solidified block does not guarantee successful contract execution.”
+- **Checked:** 2026-12-20
+
+### भारत में ऑनलाइन वित्तीय धोखाधड़ी की हेल्पलाइन 1930
+
+गृह मंत्रालय के अनुसार ऑनलाइन साइबर शिकायत दर्ज कराने में मदद के लिए टोल-फ़्री नंबर 1930 उपलब्ध है।
+
+- **Official page:** [https://www.pib.gov.in/PressReleasePage.aspx?PRID=2287674&lang=1&reg=1](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2287674&lang=1&reg=1)
+- **The page says:** “A toll-free Helpline number ‘1930’ has been operationalized to get assistance in lodging online cyber complaints.”
+- **Checked:** 2026-12-20
+
+### Tron पर USDT मिलने की पुष्टि के लिए टोकन कॉन्ट्रैक्ट, पता और रकम मिलाएँ
+
+Tron की गाइड सफल ट्रांसफ़र के रिकॉर्ड में टोकन का कॉन्ट्रैक्ट पता, पाने वाले का पता और रकम मिलाने को कहती है।
+
+- **Official page:** [https://developers.tron.network/docs/track-1-exchange-and-custodial-wallet-integration](https://developers.tron.network/docs/track-1-exchange-and-custodial-wallet-integration)
+- **The page says:** “verify the token contract, recipient, and amount in the corresponding \`Transfer\` event.”
+- **Checked:** 2026-12-20
+
+### ‘डिजिटल अरेस्ट’ की कॉल आए तो संबंधित एजेंसी से सीधे पुष्टि करें
+
+CERT-In की सलाह है कि क़ानून लागू करने वाली एजेंसी के नाम से फ़ोन आए तो फ़ोन करने वाले की पहचान सीधे संबंधित एजेंसी से जाँचें।
+
+- **Official page:** [https://www.cert-in.org.in/s2cMainServlet?VLCODE=CIAD-2024-0050&pageid=PUBVLNOTES02](https://www.cert-in.org.in/s2cMainServlet?VLCODE=CIAD-2024-0050&pageid=PUBVLNOTES02)
+- **The page says:** “Verify their identity by directly contacting the relevant agency.”
+- **Checked:** 2026-12-20
+
+### वॉलेट की लेनदेन सूची से भुगतान का पता कॉपी करने में जोखिम
+
+MetaMask की सुरक्षा रिपोर्ट भरोसेमंद स्रोत से पता लेने की सलाह देती है। लेनदेन सूची में असली पते जैसा दिखने वाला दूसरा पता हो सकता है।
+
+- **Official page:** [https://metamask.io/news/metamask-security-monthly-may-2024](https://metamask.io/news/metamask-security-monthly-may-2024)
+- **The page says:** “users should avoid copying addresses directly from their transaction history and instead, copy them from a trusted source.”
+- **Checked:** 2026-12-20
+
 सुधार और अपडेट:[चैनल जॉइन करें](https://t.me/usdt_in_guide)
