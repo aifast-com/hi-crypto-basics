@@ -4,7 +4,7 @@
 
 सीमाएँ बदलती रहती हैं; यह सूची साप्ताहिक रूप से दोबारा जाँची जाती है।
 
-हम साप्ताहिक दोबारा जाँचते हैं; बदलाव Telegram चैनल पर आते हैं:[USDT India Guide](https://t.me/usdt_in_guide)
+हम साप्ताहिक दोबारा जाँचते हैं; बदलाव Telegram चैनल पर आते हैं:[USDT India Guide](https://t.me/+1JH8Vc5d88E1YjBl)
 
 ## हाल के बदलाव (आधिकारिक changelog)
 
@@ -276,4 +276,4 @@ MetaMask की सुरक्षा रिपोर्ट भरोसेम�
 - **The page says:** “users should avoid copying addresses directly from their transaction history and instead, copy them from a trusted source.”
 - **Checked:** 2026-12-20
 
-सुधार और अपडेट:[चैनल जॉइन करें](https://t.me/usdt_in_guide)
+सुधार और अपडेट:[चैनल जॉइन करें](https://t.me/+1JH8Vc5d88E1YjBl)
