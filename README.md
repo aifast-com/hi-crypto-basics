@@ -276,4 +276,52 @@ MetaMask की सुरक्षा रिपोर्ट भरोसेम�
 - **The page says:** “users should avoid copying addresses directly from their transaction history and instead, copy them from a trusted source.”
 - **Checked:** 2026-12-20
 
+### TRON: अनपेक्षित TRC-20 approvals समय-समय पर=revoke करें
+
+TRON docs: periodically revoke unused TRC-20 approvals — a long-running approval to a now-defunct DApp is an open door if that DApp's contracts get exploited later; manage active approvals via TRONSCAN's wallet view.
+
+- **Official page:** [https://developers.tron.network/docs/tron-network-security-and-scam-prevention-guide](https://developers.tron.network/docs/tron-network-security-and-scam-prevention-guide)
+- **The page says:** “Periodically revoke unused TRC-20 approvals. A long-running approval to a now-defunct DApp is an open door if that DApp's contracts get exploited later.” / “Use TRONSCAN's wallet view to manage active approvals.”
+- **Checked:** 2026-12-23
+
+### TRON: हार्डवेयर वॉलेट खरीदें और साइन करते समय डिवाइस स्क्रीन देखें
+
+TRON docs hardware-wallet rules: buy directly from the vendor's website (Ledger.com), never second-hand; generate a fresh seed phrase on the device itself and never accept a pre-printed seed card; when signing, the recipient and amount on the device's own screen are the ground truth, not what the host computer shows.
+
+- **Official page:** [https://developers.tron.network/docs/tron-network-security-and-scam-prevention-guide](https://developers.tron.network/docs/tron-network-security-and-scam-prevention-guide)
+- **The page says:** “Buy directly from the vendor's website (Ledger.com), never second-hand. Generate a fresh seed phrase on the device itself; never accept a pre-printed seed card.” / “Verify the device's display when signing — the recipient and amount shown on the device's screen are the ground truth, not what the host computer shows.”
+- **Checked:** 2026-12-23
+
+### TRON: seed phrase मास्टर बैकअप है — कोई सपोर्ट कभी नहीं माँगता
+
+TRON docs: the seed phrase (mnemonic) is the master backup of the wallet — anyone with the phrase can drain every account derived from it; never share it with anyone, including wallet support staff, and no legitimate support team ever asks for it. Fake support scammers watch public Telegram and Discord channels, DM the asker and end with "I need your seed phrase / private key to help you".
+
+- **Official page:** [https://developers.tron.network/docs/tron-network-security-and-scam-prevention-guide](https://developers.tron.network/docs/tron-network-security-and-scam-prevention-guide)
+- **The page says:** “Anyone with the phrase can drain every account derived from it.” / “Never share the phrase with anyone, including wallet support staff. No legitimate support team ever asks for your seed phrase.” / “The script always ends with "I need your seed phrase / private key to help you" or "connect your wallet to this site."”
+- **Checked:** 2026-12-23
+
+### TRON: ~3 सेकंड ब्लॉक — भेजा गया पैसा गया
+
+TRON docs: TRON's low fees and ~3-second blocks make it attractive for legitimate use but also for high-velocity attack flows; treat any operation that signs a transaction with the same care as a bank wire — once it leaves your account, it's gone.
+
+- **Official page:** [https://developers.tron.network/docs/tron-network-security-and-scam-prevention-guide](https://developers.tron.network/docs/tron-network-security-and-scam-prevention-guide)
+- **The page says:** “TRON's low fees and ~3-second blocks make it attractive for legitimate use but also for high-velocity attack flows.” / “once it leaves your account, it's gone”
+- **Checked:** 2026-12-23
+
+### धोखाधड़ी के आँकड़े: 84% फ़िलिपीनो वयस्क, ₹-बिलियन नुकसान
+
+Coins.ph's user advisory cites GASA's State of Scams Philippines Report 2026: 84% of Filipino adults had encountered a scam in the past year, up from 77%; GASA estimates annual nationwide losses at ₱121.8 billion, and scammers' use of e-wallets to move stolen money rose from 34% to 73%. A separate CICC report: 18,633 cybercrime complaints in 2025, up from 10,004 in 2024, with reported losses of ₱418.2 million.
+
+- **Official page:** [https://www.coins.ph/en-ph/blog/user-advisory-coins-ph-urges-vigilance-against-fraudulent-schemes-as-yearly-scam-losses-for-filipinos-reach-billions](https://www.coins.ph/en-ph/blog/user-advisory-coins-ph-urges-vigilance-against-fraudulent-schemes-as-yearly-scam-losses-for-filipinos-reach-billions)
+- **The page says:** “Coins.ph notes that 84% of Filipino adults had encountered a scam in the past year, up from 77%. GASA estimates annual losses nationwide at ₱121.8 billion. Scammers' use of e-wallets to move stolen money rose from 34% to 73%” / “the agency received 18,633 cybercrime complaints in 2025, up from 10,004 in 2024. Reported losses from fraud, hacking and phishing reached ₱418.2 million” / “State of Scams Philippines Report 2026”
+- **Checked:** 2026-12-23
+
+### FIU-IND: कोई पर्सनल क्वेरी/लेटर — धोखा है, रिपोर्ट करें
+
+FIU-IND homepage warning: FIU-India does not seek any information from individuals — if anyone receives such a letter or query it is a fraud and should be reported to the police and brought to FIU-IND's notice.
+
+- **Official page:** [https://fiuindia.gov.in/](https://fiuindia.gov.in/)
+- **The page says:** “FIU-India does not seek any information from individuals. If any person receives any such letter/query, it is a fraud and it should be immediately reported to the Police and also brought to the notice of FIU-IND”
+- **Checked:** 2026-12-23
+
 सुधार और अपडेट:[चैनल जॉइन करें](https://t.me/+1JH8Vc5d88E1YjBl)
